@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="copyright" content="© 2026 Wakeline Media. All rights reserved."><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light"><title>7 Sips Beta</title><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="7 Sips"><meta name="theme-color" content="#FF5A36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="sips-build" content="9e0c2f7dbf"><meta name="description" content="Wakeline 7 Sips: seven quick morning games, one a day.">
+<meta name="color-scheme" content="light"><title>7 Sips Beta</title><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="7 Sips"><meta name="theme-color" content="#FF5A36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="sips-build" content="2bb57ce426"><meta name="description" content="Wakeline 7 Sips: seven quick morning games, one a day.">
 <style>
   :root { --bg:#FAF6EC; --panel:#F1E7D5; --panel-2:#E8D9C0; --ink:#4A3826; --ink-dim:#94806A; --accent:#AD7F4E; --accent-2:#D3B183; --up:#7FA66C; --down:#C17B5D; --line:rgba(74,56,38,0.13); }
   html { background:#FAF6EC; }
@@ -974,6 +974,9 @@ html.lk-lock #pvBar { display:none; }
 #game .ws-cell { font-size:17px; }
 #game .ws-cell.start { position:relative; z-index:2; transform:scale(1.22); background:#4A2A14 !important; color:#FFFDF6 !important; border-color:#4A2A14 !important; box-shadow:0 4px 10px rgba(40,20,8,.35); transition:transform .08s ease-out; }
 #game .ws-grid { touch-action:pan-y !important; }
+/* Dec 6: champion line on the daily splash, a small trophy beside the words, centered */
+.wl-splash .sp-champ { display:inline-flex; align-items:center; justify-content:center; gap:7px; align-self:center; width:auto; max-width:86vw; margin:2px auto 0; padding:7px 16px 7px 12px; text-align:center; line-height:1.25; box-shadow:0 2px 8px rgba(90,40,10,.18); }
+.wl-splash .sp-champ svg.pl-ic { width:22px !important; height:22px !important; max-width:22px; margin:0; vertical-align:middle; flex:none; filter:none; animation:none; }
 </style></head><body><div class="wrap" id="app">
 <header class="app-hd">
   <div class="hd-row"><div class="brand"><svg class="wl-logo" viewBox="0 0 1024 1024" width="30" height="30" role="img" aria-label="Wakeline Media"><defs><linearGradient id="wlSunH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset="1" stop-color="#FFC24B"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="#FF5A36"/><polyline class="wl-line" points="200,430 318,700 440,470 560,700 700,330" fill="none" stroke="#0B0D12" stroke-width="70" stroke-linejoin="round" stroke-linecap="round"/><circle class="wl-sun" cx="790" cy="236" r="92" fill="url(#wlSunH)"/></svg><span class="wm7">7 Sips</span><span class="beta-tag">Beta</span></div><div id="hdMe"></div></div>
