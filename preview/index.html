@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="copyright" content="© 2026 Wakeline Media. All rights reserved."><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="color-scheme" content="light"><title>7 Sips PREVIEW</title><meta name="robots" content="noindex"><meta name="sips-build" content="39f239b00b"><meta name="description" content="Wakeline 7 Sips: seven quick morning games, one a day.">
+<meta name="color-scheme" content="light"><title>7 Sips PREVIEW</title><meta name="robots" content="noindex"><meta name="sips-build" content="1a2f1d66b6"><meta name="description" content="Wakeline 7 Sips: seven quick morning games, one a day.">
 <style>
   :root { --bg:#FAF6EC; --panel:#F1E7D5; --panel-2:#E8D9C0; --ink:#4A3826; --ink-dim:#94806A; --accent:#AD7F4E; --accent-2:#D3B183; --up:#7FA66C; --down:#C17B5D; --line:rgba(74,56,38,0.13); }
   html { background:#FAF6EC; }
@@ -1056,15 +1056,20 @@ section.lb:has(#ssH) .lb-sub { color:#5D6A8F; }
 .lb-row.top1:not(.ss-row):not(.reigning), .lb-row.me.top1:not(.ss-row):not(.reigning) { border-color:#2A170C !important; background:linear-gradient(100deg, #3B2414 0%, #5A3820 60%, #6E4628 100%) !important; }
 .lb-row.top1:not(.ss-row):not(.reigning) .lb-nm b, .lb-row.top1:not(.ss-row):not(.reigning) .lb-pts, .lb-row.top1:not(.ss-row):not(.reigning) .lb-pts b { color:#FFF3E2 !important; }
 .lb-row.top1:not(.ss-row):not(.reigning) .lb-nm i, .lb-row.top1:not(.ss-row):not(.reigning) .lb-pts { color:#E8CDB0 !important; }
-.lb-row.top1:not(.ss-row):not(.reigning) .lb-nm small { background:rgba(255,243,226,.14) !important; color:#FFE9C8 !important; border-color:rgba(255,243,226,.25) !important; }
+.lb-row.top1:not(.ss-row):not(.reigning) .lb-nm small:not(.tt) { background:rgba(255,243,226,.14) !important; color:#FFE9C8 !important; border-color:rgba(255,243,226,.25) !important; }
 .lb-row.top1:not(.ss-row):not(.reigning) .lb-mug { box-shadow:0 0 0 2px rgba(255,243,226,.35); border-radius:50%; }
 .lb-row.top3:not(.ss-row), .lb-row.me.top3:not(.ss-row) { border-color:#CD7F32 !important; background:linear-gradient(100deg, rgba(205,127,50,.26) 0%, rgba(240,190,140,.18) 45%, #FFF8F0 80%) !important; }
 /* season leader mirrors the weekly leader: a dark row, in midnight navy */
 .lb-row.ss-row.top1, .lb-row.me.ss-row.top1 { border-color:#141C38 !important; background:linear-gradient(100deg, #1E2A50 0%, #2B3A67 60%, #3A4C80 100%) !important; }
 .lb-row.ss-row.top1 .lb-nm b, .lb-row.ss-row.top1 .lb-pts, .lb-row.ss-row.top1 .lb-pts b, .lb-row.ss-row.top1 .ss-tr { color:#F2F5FF !important; }
 .lb-row.ss-row.top1 .lb-nm i, .lb-row.ss-row.top1 .lb-pts { color:#C9D3F0 !important; }
-.lb-row.ss-row.top1 .lb-nm small { background:rgba(242,245,255,.14) !important; color:#E4EAFF !important; border-color:rgba(242,245,255,.25) !important; }
+.lb-row.ss-row.top1 .lb-nm small:not(.tt) { background:rgba(242,245,255,.14) !important; color:#E4EAFF !important; border-color:rgba(242,245,255,.25) !important; }
 .lb-row.ss-row.top1 .lb-mug { box-shadow:0 0 0 2px rgba(242,245,255,.35); border-radius:50%; }
+/* Dec 8: titles stay readable on the dark leader rows: a solid light pill with dark text (special animated titles keep their own look) */
+.lb-row.top1:not(.ss-row):not(.reigning) .lb-nm small.tt:not(.tt4):not(.tt5):not(.ttoo) { background:#FFF3E2 !important; border:1px solid rgba(255,243,226,.6) !important; box-shadow:none !important; }
+.lb-row.top1:not(.ss-row):not(.reigning) .lb-nm small.tt:not(.tt4):not(.tt5):not(.ttoo) { color:#3B2414 !important; -webkit-text-fill-color:#3B2414 !important; }
+.lb-row.ss-row.top1 .lb-nm small.tt:not(.tt4):not(.tt5):not(.ttoo) { background:#EEF2FF !important; border:1px solid rgba(238,242,255,.6) !important; box-shadow:none !important; }
+.lb-row.ss-row.top1 .lb-nm small.tt:not(.tt4):not(.tt5):not(.ttoo) { color:#1E2A50 !important; -webkit-text-fill-color:#1E2A50 !important; }
 </style></head><body><div id="pvBar" style="position:sticky;top:0;z-index:999;background:#0B0D12;color:#FFC24B;font:600 12.5px system-ui;text-align:center;padding:6px">PREVIEW · test copy · separate save and test leaderboard</div><div class="wrap" id="app">
 <header class="app-hd">
   <div class="hd-row"><div class="brand"><svg class="wl-logo" viewBox="0 0 1024 1024" width="30" height="30" role="img" aria-label="Wakeline Media"><defs><linearGradient id="wlSunH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset="1" stop-color="#FFC24B"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="#FF5A36"/><polyline class="wl-line" points="200,430 318,700 440,470 560,700 700,330" fill="none" stroke="#0B0D12" stroke-width="70" stroke-linejoin="round" stroke-linecap="round"/><circle class="wl-sun" cx="790" cy="236" r="92" fill="url(#wlSunH)"/></svg><span class="wm7">7 Sips</span><span class="beta-tag">Beta</span></div><div id="hdMe"></div></div>
